@@ -1,0 +1,142 @@
+[
+  {
+    "word": "Ever",
+    "start": 0.0,
+    "end": 0.34
+  },
+  {
+    "word": "wondered",
+    "start": 0.34,
+    "end": 0.76
+  },
+  {
+    "word": "how",
+    "start": 0.76,
+    "end": 1.02
+  },
+  {
+    "word": "computers",
+    "start": 1.02,
+    "end": 1.52
+  },
+  {
+    "word": "learn",
+    "start": 1.52,
+    "end": 1.94
+  },
+  {
+    "word": "without",
+    "start": 1.94,
+    "end": 2.28
+  },
+  {
+    "word": "being",
+    "start": 2.28,
+    "end": 2.7
+  },
+  {
+    "word": "explicitly",
+    "start": 2.7,
+    "end": 3.24
+  },
+  {
+    "word": "programmed?",
+    "start": 3.24,
+    "end": 3.8
+  },
+  {
+    "word": "That's",
+    "start": 4.72,
+    "end": 5.16
+  },
+  {
+    "word": "Machine",
+    "start": 5.16,
+    "end": 5.52
+  },
+  {
+    "word": "Learning!",
+    "start": 5.52,
+    "end": 5.9
+  },
+  {
+    "word": "They",
+    "start": 6.82,
+    "end": 7.04
+  },
+  {
+    "word": "learn",
+    "start": 7.04,
+    "end": 7.34
+  },
+  {
+    "word": "patterns",
+    "start": 7.34,
+    "end": 7.76
+  },
+  {
+    "word": "from",
+    "start": 7.76,
+    "end": 8.14
+  },
+  {
+    "word": "data",
+    "start": 8.14,
+    "end": 8.48
+  },
+  {
+    "word": "and",
+    "start": 8.48,
+    "end": 8.98
+  },
+  {
+    "word": "use",
+    "start": 8.98,
+    "end": 9.22
+  },
+  {
+    "word": "them",
+    "start": 9.22,
+    "end": 9.48
+  },
+  {
+    "word": "to",
+    "start": 9.48,
+    "end": 9.68
+  },
+  {
+    "word": "make",
+    "start": 9.68,
+    "end": 9.9
+  },
+  {
+    "word": "predictions.",
+    "start": 9.9,
+    "end": 10.38
+  },
+  {
+    "word": "Let's",
+    "start": 11.32,
+    "end": 11.72
+  },
+  {
+    "word": "learn",
+    "start": 11.72,
+    "end": 12.02
+  },
+  {
+    "word": "ML",
+    "start": 12.02,
+    "end": 12.36
+  },
+  {
+    "word": "from",
+    "start": 12.36,
+    "end": 12.68
+  },
+  {
+    "word": "scratch!",
+    "start": 12.68,
+    "end": 12.96
+  }
+]

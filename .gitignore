@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment Variables & API Keys (NEVER commit secrets)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Outputs, Renders & Remotion Caches
+out/
+dist/
+build/
+.remotion/
+
+# Python Virtual Environments & Bytecode
+.venv/
+tools/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Temporary / intermediate media & Whisper files
+**/_temp*
+**/_raw*
+**/_words*
+**/_aligned*
+**/_edge_gen.py
+
+# System & Editor Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Archives & Logs
+*.zip
+*.tar.gz
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

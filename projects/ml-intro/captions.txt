@@ -1,0 +1,2 @@
+Ever wondered how computers learn without being explicitly programmed? That's Machine Learning! They learn patterns from data and use them to make predictions. Let's learn ML from scratch!
+
