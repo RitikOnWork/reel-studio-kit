@@ -209,16 +209,16 @@ export const Reel: React.FC<ReelProps> = ({ brand = mlBrand, debugSafeZones, pro
         </div>
       </SceneBlock>
 
-      {/* 3D PROGRAMMER CHARACTER (Always on, within safe zone, never overlaps captions) */}
+      {/* PROGRAMMER CHARACTER (Always on, within safe zone, never overlaps captions) */}
       <div
         style={{
           position: "absolute",
-          left: 540,
-          top: 960,
+          left: 600,
+          top: 825,
           zIndex: 10,
         }}
       >
-        <ProgrammerCharacter mouth={m} scene={currentScene} size={380} />
+        <ProgrammerCharacter mouth={m} scene={currentScene} width={300} />
       </div>
 
       {/* WORD-SYNCED KARAOKE CAPTIONS */}
