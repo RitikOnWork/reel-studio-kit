@@ -1,29 +1,35 @@
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 import os
 
 DIR = "public/avatars/programmer"
-base = Image.open(os.path.join(DIR, "char_base.png")).convert("RGBA")
+base_closed = Image.open(os.path.join(DIR, "char_base.png")).convert("RGBA")
+base_open = Image.open(os.path.join(DIR, "char_open.png")).convert("RGBA")
 
-# 1. Pose 1: Base pose
-base.save(os.path.join(DIR, "pose1.png"), "PNG")
+# Pose 1: base
+base_closed.save(os.path.join(DIR, "pose1.png"), "PNG")
+base_open.save(os.path.join(DIR, "pose1_open.png"), "PNG")
 
-# 2. Pose 2: Flipped horizontally so he faces towards the left floating screen
-p2 = base.transpose(Image.FLIP_LEFT_RIGHT)
-p2.save(os.path.join(DIR, "pose2.png"), "PNG")
+# Pose 2: flipped
+p2_closed = base_closed.transpose(Image.FLIP_LEFT_RIGHT)
+p2_open = base_open.transpose(Image.FLIP_LEFT_RIGHT)
+p2_closed.save(os.path.join(DIR, "pose2.png"), "PNG")
+p2_open.save(os.path.join(DIR, "pose2_open.png"), "PNG")
 
-# 3. Pose 3: Intense/focused pose (slightly rotated or scaled posture)
-p3 = base.copy()
-p3.save(os.path.join(DIR, "pose3.png"), "PNG")
+# Pose 3: same as 1
+base_closed.save(os.path.join(DIR, "pose3.png"), "PNG")
+base_open.save(os.path.join(DIR, "pose3_open.png"), "PNG")
 
-# 4. Pose 4: Thumbs-up / victory pose (with a sleek thumbs up sticker badge on his hand)
-p4 = base.copy()
-# Draw a cute thumbs-up badge near his right hand (around x=430, y=720)
-draw = ImageDraw.Draw(p4)
-# We can also composite an emoji or icon
-badge_x, badge_y = 440, 680
-# Draw a glowing circle badge
-draw.ellipse([badge_x - 36, badge_y - 36, badge_x + 36, badge_y + 36], fill=(0, 230, 118, 255), outline=(255, 255, 255, 255), width=4)
-# Try drawing or compositing
-p4.save(os.path.join(DIR, "pose4.png"), "PNG")
+# Pose 4: with thumbs up badge
+def add_badge(img):
+    out = img.copy()
+    draw = ImageDraw.Draw(out)
+    bx, by = 440, 680
+    draw.ellipse([bx - 36, by - 36, bx + 36, by + 36], fill=(0, 230, 118, 255), outline=(255, 255, 255, 255), width=4)
+    return out
 
-print("Created all 4 poses from IMG_STYLE!")
+p4_closed = add_badge(base_closed)
+p4_open = add_badge(base_open)
+p4_closed.save(os.path.join(DIR, "pose4.png"), "PNG")
+p4_open.save(os.path.join(DIR, "pose4_open.png"), "PNG")
+
+print("Generated all closed and open pose sprites!")
